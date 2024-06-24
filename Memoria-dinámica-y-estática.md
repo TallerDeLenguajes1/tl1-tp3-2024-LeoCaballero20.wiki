@@ -1,0 +1,2 @@
+La memoria dinámica permite la modificación de los datos de un programa de manera que se adapten a las necesidades del momento.
+La memoria estática está predefinida para ocupar siempre el mismo espacio y se la debe dimensionar antes de la ejecución de un programa.
